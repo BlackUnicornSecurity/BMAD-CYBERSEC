@@ -119,6 +119,8 @@ The culmination of the intelligence cycle is all-source intelligence, incorporat
 
 ### 2.4 Email & Phone Research
 
+**Hosted identifier research:** [UserSearch](https://usersearch.com/) combines username, email and phone research with premium data sources in one platform. Some username searches need no account; full access requires an account and premium data is paid. Review results as investigative leads and corroborate matches with source evidence.
+
 **Email:**
 - Hunter.io - Domain-specific email searches
 - email-format - Email address location
